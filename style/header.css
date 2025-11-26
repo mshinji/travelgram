@@ -1,6 +1,6 @@
 header {
   padding-block: 32px;
-    font: var(--text-md);
+  font: var(--text-md);
 }
 
 header .container {
@@ -24,7 +24,7 @@ header .container {
   margin-bottom: 8px;
 }
 
-#info ul {
+#info {
   list-style: none;
   display: flex;
   flex-direction: column;
